@@ -1,3 +1,9 @@
+## [0.3.1] - 2026-12-02
+
+### Changed
+- `mcp_bundle` floor raised to `^0.4.16` (expression integer literals are integers).
+- README links to samples, lessons and the magazine.
+
 ## [0.3.0] - 2026-11-04 - Ingest entry
 
 ### Breaking (behaviour through the dependency)
